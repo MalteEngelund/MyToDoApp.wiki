@@ -12,9 +12,9 @@ ToDo-appen hjælper brugere med at organisere deres opgaver i overskuelige liste
 * Rediger item: Brugeren kan ændre teksten på eksisterende opgaver.
 ## Databehandling og lagring
 ### Local Storage
-Appen gemmer alle data lokalt i browserens localStorage.
-Data bevares mellem sessioner uden behov for login eller ekstern server.
-Brugeren har fuld kontrol over sine data på sin egen enhed.
+* Appen gemmer alle data lokalt i browserens localStorage.
+* Data bevares mellem sessioner uden behov for login eller ekstern server.
+* Brugeren har fuld kontrol over sine data på sin egen enhed.
 ## Design og brugeroplevelse
 ### Responsivt design (Mobile First)
 * Appen skal designes med mobile-first-principper, hvilket betyder, at layout og funktionalitet optimeres først og fremmest til smartphones.
